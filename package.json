@@ -1,0 +1,25 @@
+{
+  "name": "cyber-awareness-instagram-ui",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SAGA7890/cyber-awareness-instagram-ui.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SAGA7890/cyber-awareness-instagram-ui/issues"
+  },
+  "homepage": "https://github.com/SAGA7890/cyber-awareness-instagram-ui#readme",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
